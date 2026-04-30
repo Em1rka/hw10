@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: black;
+}
+
+.users_page {
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.users_title {
+  margin: 0 0 16px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.search_input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid black;
+  font-size: 16px;
+  color: black;
+  background: white;
+}
+
+.search_input:focus {
+  outline: 2px solid red;
+}
+
+.loading_text,
+.empty_text {
+  margin-top: 16px;
+  color: gray;
+}
+
+.error_text {
+  margin-top: 16px;
+  color: red;
+  font-weight: 700;
+}
+
+.user_list {
+  margin-top: 16px;
+}
+
+.user_item {
+  padding: 10px;
+  border: 1px solid black;
+  border-bottom: 0;
+}
+
+.user_item:last-child {
+  border-bottom: 1px solid black;
+}
+
+.user_name {
+  margin: 0;
+}
